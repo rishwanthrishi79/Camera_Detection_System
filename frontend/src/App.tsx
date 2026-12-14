@@ -10,6 +10,7 @@ import { IncidentsPage } from './pages/IncidentsPage';
 import { AnalyticsPage } from './pages/AnalyticsPage';
 import { ExperimentsPage } from './pages/ExperimentsPage';
 import { ExplainabilityPage } from './pages/ExplainabilityPage';
+import { FaceMatchPage } from './pages/FaceMatchPage';
 import { useAuth } from './hooks/useAuth';
 
 const queryClient = new QueryClient();
@@ -47,6 +48,7 @@ export const App: React.FC = () => {
           <Route path="/analytics" element={<ProtectedRoute><AnalyticsPage /></ProtectedRoute>} />
           <Route path="/experiments" element={<ProtectedRoute><ExperimentsPage /></ProtectedRoute>} />
           <Route path="/explainability" element={<ProtectedRoute><ExplainabilityPage /></ProtectedRoute>} />
+          <Route path="/face-match" element={<ProtectedRoute><FaceMatchPage /></ProtectedRoute>} />
 
           <Route path="*" element={<Navigate to="/dashboard" replace />} />
         </Routes>

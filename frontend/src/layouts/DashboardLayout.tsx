@@ -12,7 +12,8 @@ import {
   LogOut, 
   User as UserIcon,
   Activity,
-  Cpu
+  Cpu,
+  ScanFace
 } from 'lucide-react';
 import { useAuth } from '../hooks/useAuth';
 
@@ -34,6 +35,7 @@ export const DashboardLayout: React.FC<DashboardLayoutProps> = ({ children }) =>
     { label: 'Business Analytics', path: '/analytics', icon: BarChart3 },
     { label: 'Research Experiments', path: '/experiments', icon: FlaskConical },
     { label: 'Explainable AI', path: '/explainability', icon: Eye },
+    { label: 'Face Match', path: '/face-match', icon: ScanFace },
   ];
 
   return (
