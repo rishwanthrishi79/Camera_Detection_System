@@ -1,0 +1,75 @@
+# Python / backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+.env
+.env.*
+!.env.example
+*.log
+
+# Python build and package files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Node.js / frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.npm/
+.pnpm-store/
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend test and coverage output
+coverage/
+.vite/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Database and local data
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated files and runtime artifacts
+storage/evidence/*
+storage/exports/*
+storage/heatmaps/*
+storage/models/*
+storage/reports/*
+storage/video_clips/*
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Keep storage folders in version control
+!storage/
+!storage/**/
+!.gitkeep
